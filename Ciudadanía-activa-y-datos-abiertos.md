@@ -1,4 +1,4 @@
-# 3 Ciudadanía activa y datos abiertos
+# Ciudadanía activa y datos abiertos
 
 ## ¿Qué es el monitoreo cívico?
 
